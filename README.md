@@ -1,10 +1,9 @@
+# Annondo support page
 
-# Support page
+A one-page website from 2022: the support page for [Annondo](https://github.com/Am1r8/Annondo), an app for school announcements. It isn't affiliated with Apple.
 
-A website created for apple store support.
+Problems with the app go to [Annondo's issues](https://github.com/Am1r8/Annondo/issues).
 
-Link: http://support-page.vercel.app/
+To see the page, open `index.html` in a browser.
 
-## Created by who???!
-
-Created By AlPHA With ❤️
+Amir Soleimanian
